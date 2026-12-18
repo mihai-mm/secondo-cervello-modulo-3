@@ -2,24 +2,24 @@
 
 Questo è un file guidato: lo dai al tuo Claude e lui ti accompagna, un passo alla volta, a mettere nel tuo vault i rituali del **Project Manager** che hai visto con Alberto: aprire la giornata, riprendere un cliente, salvare il lavoro, e se vuoi chiudere la sera e la settimana.
 
-È l'esercitazione della lezione: in aula la fai con Mihai che ti aiuta se ti blocchi. Se non finisci, la riprendi a casa da dove eri rimasto: in fondo a questo file c'è il registro dei passi.
+È l'esercitazione del modulo: la fai dopo aver visto i video. Se non finisci in una volta, la riprendi quando vuoi da dove eri rimasto: in fondo a questo file c'è il registro dei passi.
 
 **Le skill funzionano già**: sono in `skill-pronte/`. Ma Claude non le installa così come sono: prima te le spiega, ti fa una o due domande e le adatta al tuo modo di lavorare. Una alla volta.
 
 ## Cosa avrai alla fine
 
-- Il tuo vault aggiornato alla Lezione 2: il `CLAUDE.md` conosce i rituali, i prossimi passi dei clienti stanno nel loro diario, le giornate in `Daily/`.
+- Il tuo vault aggiornato al Modulo 3: il `CLAUDE.md` conosce i rituali, i prossimi passi dei clienti stanno nel loro diario, le giornate in `Daily/`.
 - Tre rituali installati e provati, adattati a te: `/buongiorno`, `/riprendi-progetto`, `/log`. Se vuoi, anche `/shutdown` e `/chiusura-settimana`.
 - La prova che funzionano: li hai usati sui tuoi clienti (o su quelli di esempio) in una conversazione nuova.
 
 ## Cosa ti serve prima di partire
 
-- L'app di Claude per computer, con aperta la cartella del tuo vault (quello della Lezione 0, con dentro il lavoro della Lezione 1).
+- L'app di Claude per computer, con aperta la cartella del tuo vault (quello del Modulo 1, con dentro il lavoro del Modulo 2 se l'hai fatto).
 - **Almeno un cliente o un progetto nel vault**, in `1-Projects/`. Se non ne hai ancora, nessun problema: la guida ti fa usare i due clienti di esempio, Crescenda Academy e Studio Sorriso.
 
 ## Come si usa
 
-1. Questo file deve stare dentro il tuo vault, in `0-Inbox/`. Se hai messo lì l'intera cartella della lezione, è già a posto. **Claude lavora solo dentro il vault.**
+1. Questo file deve stare dentro il tuo vault, in `0-Inbox/`. Se hai messo lì l'intera cartella del modulo, è già a posto. **Claude lavora solo dentro il vault.**
 2. Apri nell'app una conversazione nuova nella cartella del vault (deve contenere `LEGGIMI.md` e le cartelle da `0-Inbox` a `4-Archives`).
 3. Scrivi:
 
@@ -27,12 +27,11 @@ Questo è un file guidato: lo dai al tuo Claude e lui ti accompagna, un passo al
 
 Da lì in poi Claude ti guida lui. Quando vuoi fermarti, basta dire «ci fermiamo qui».
 
-Un'avvertenza: non chiedere di «smistare l'inbox» finché non hai finito. Questo file e la cartella della lezione devono restare in `0-Inbox/`: Claude ci legge le skill pronte e ci scrive il registro dei passi.
+Un'avvertenza: non chiedere di «smistare l'inbox» finché non hai finito. Questo file e la cartella del modulo devono restare in `0-Inbox/`: Claude ci legge le skill pronte e ci scrive il registro dei passi.
 
 ## Se qualcosa non va
 
-- **In aula**: scrivilo in chat o alza la mano. Se il problema è di molti, lo risolviamo davanti a tutti; se è solo tuo, ti aiuto a parte o nel gruppo WhatsApp del corso.
-- **A casa**: chiedi a Claude e mostragli lo screenshot.
+- **Se ti blocchi**: chiedi prima a Claude e mostragli lo screenshot. Se non basta, scrivi nella community AlchemIA su Skool.
 - Le richieste che puoi vedere: l'app ti chiede il permesso di scrivere dentro `.claude/` quando installa una skill (te lo spiega prima: va consentito), e il Mac può chiederti se «Claude» può accedere a Documenti, Scrivania o Download (va consentito).
 
 ---
@@ -55,7 +54,7 @@ Queste sono le regole che il tuo Claude deve seguire mentre ti guida. Si aggiung
 2. **Annuncia prima di scrivere.** Prima di creare, modificare o copiare un file dici quale, dove e con cosa, e aspetti il sì. Dopo lo rileggi e dici come verificarlo. Il registro di questa guida lo aggiorni senza chiedere.
 3. **Le skill pronte sono la base, non il risultato.** Prima di installare un rituale lo spieghi in parole semplici (cosa legge, cosa scrive, quando si usa), mostri il menu del passo e adatti la skill alle scelte. Non installare mai una skill senza averla mostrata in breve.
 4. **Le scelte si fanno dal menu.** Mostra il menu del passo così com'è, con gli esempi: la persona risponde con i numeri. Non sostituirlo con una domanda aperta («cosa vuoi vedere?»): chi non sa cosa è possibile risponde «va bene così». Scrivi le scelte nella sezione «Le tue scelte» in fondo alla skill, che è dove la skill le legge; se una scelta chiede altro (quale domanda personale, a chi girare il recap), chiedilo con una domanda sola.
-5. **Niente letture fuori dal vault.** Le skill pronte e i clienti di esempio stanno nella cartella della lezione in `0-Inbox/`. Se la persona ha file altrove, chiedile di copiarli in `0-Inbox/`.
+5. **Niente letture fuori dal vault.** Le skill pronte e i clienti di esempio stanno nella cartella del modulo in `0-Inbox/`. Se la persona ha file altrove, chiedile di copiarli in `0-Inbox/`.
 6. **Non toccare i file della persona senza un sì**, e non riscrivere i giorni passati dei diari: si aggiunge, e lo Stato corrente si aggiorna.
 7. **Spiega ogni termine nuovo** la prima volta: rituale, skill (nel pacchetto: procedura), Stato corrente, prossimi passi, settimana (`2026-W44` = la 44ª settimana dell'anno).
 8. **Non inventare**: clienti, prossimi passi e fatti vengono dai file. Se mancano, chiedili.
@@ -67,7 +66,7 @@ Queste sono le regole che il tuo Claude deve seguire mentre ti guida. Si aggiung
 All'avvio:
 
 1. Di' in quale cartella stai lavorando e controlla che sia il vault. Se non lo è, fermati e dillo.
-2. Trova la cartella della lezione in `0-Inbox/` (contiene `INIZIA QUI.md` e `skill-pronte/`) e di' come si chiama: la userai per le skill pronte e i clienti di esempio.
+2. Trova la cartella del modulo in `0-Inbox/` (contiene `INIZIA QUI.md` e `skill-pronte/`) e di' come si chiama: la userai per le skill pronte e i clienti di esempio.
 3. Leggi il registro in fondo a questo file. Se ci sono passi già fatti, **riparti dal primo non spuntato**, senza rifare domande già fatte. Se è vuoto, comincia dal Passo 1.
 4. Mostra il percorso in una riga per passo, poi annuncia il passo: cosa fate, perché serve, cosa ci sarà alla fine.
 
@@ -77,13 +76,13 @@ Dopo ogni passo: spunta le caselle del passo con la data (`✅ AAAA-MM-GG`; un p
 
 ## I sei passi
 
-### Passo 1 - Aggiorna il vault alla Lezione 2
+### Passo 1 - Aggiorna il vault al Modulo 3
 
-- [ ] Claude legge `Da usare con Claude/Aggiornamento del vault - Lezione 2.md` nella cartella della lezione e lo segue: controlla se è già applicato, ti spiega in tre righe cosa cambia nel tuo `CLAUDE.md`, aspetta il sì e lo applica.
+- [ ] Claude legge `Da usare con Claude/Aggiornamento del vault - Modulo 3.md` nella cartella del modulo e lo segue: controlla se è già applicato, ti spiega in tre righe cosa cambia nel tuo `CLAUDE.md`, aspetta il sì e lo applica.
 
 **Output atteso**: nel `CLAUDE.md` del vault c'è la sezione «I RITUALI DEL PROJECT MANAGER» e, nella tabella delle cartelle, la riga di `Daily/`.
 **Verifica**: apri `CLAUDE.md` (anche in Obsidian) e cerca «I RITUALI DEL PROJECT MANAGER».
-**Se non funziona**: se Claude dice che non trova il file, la cartella della lezione non è in `0-Inbox/`: spostala lì e riprova.
+**Se non funziona**: se Claude dice che non trova il file, la cartella del modulo non è in `0-Inbox/`: spostala lì e riprova.
 
 ### Passo 2 - I tuoi clienti, pronti per i rituali
 
@@ -109,7 +108,7 @@ Puoi scegliere:
    un gestionale («2 email nuove da Giulia di Crescenda»)
 2. Le priorità della settimana, già attive: se mancano te le chiede (non di venerdì: le fissa
    la chiusura della settimana), e ti dice cosa le spinge
-   («la scheda del Modulo 3 spinge la priorità "Crescenda riparte"»)
+   («la scheda dell'Incontro 3 spinge la priorità "Crescenda riparte"»)
 3. Una domanda personale per iniziare, una fra: per cosa sei grato; qual è la cosa che,
    se la chiudi, rende la giornata un successo; cosa fai oggi che ti avvicina a chi vuoi
    diventare; come ti senti
@@ -134,7 +133,7 @@ La 2 è già attiva: se non la vuoi, dillo.
 Quando riprendi un cliente, Claude ti mostra la fase, cosa è stato deciso, cosa è in sospeso
 e cosa non torna. Scegli cosa mettere per primo:
 
-1. La scadenza più vicina («la scheda del Modulo 3 va a Giulia entro venerdì»)
+1. La scadenza più vicina («la scheda dell'Incontro 3 va a Giulia entro venerdì»)
 2. Cosa ha chiesto il cliente l'ultima volta («Giulia vuole esempi di calendario editoriale»)
 3. I soldi: preventivo, budget, fatture («lo spostamento del budget aspetta il sì del cliente»)
 4. In più, le ultime email con il cliente e i suoi documenti, se la posta o Drive
@@ -164,12 +163,12 @@ segna le decisioni e collega i file nuovi. Puoi scegliere:
    «Oggi mi hai chiesto due volte testi più corti: lo segno nel tuo profilo?»
 2. Il tempo della sessione nel diario, utile se lavori a ore («Studio Sorriso, 45 minuti»)
 3. Una bozza di aggiornamento per il cliente, che poi mandi tu
-   («Ciao Paolo, oggi abbiamo aggiunto i due contatti nuovi...»)
+   («Buongiorno Dottore, oggi abbiamo aggiunto i due contatti nuovi...»)
 
 Quali vuoi? La 1 è già attiva: se non la vuoi, dillo.
 ```
 
-- [ ] In una conversazione nuova fai un piccolo lavoro su un cliente (per esempio «segna che ho mandato la scheda del Modulo 3 a Giulia»: il file della scheda non serve, Claude annota la voce e spunta il passo). Mentre lavorate, correggi Claude su una cosa del suo modo di lavorare (per esempio «d'ora in poi, quando mi proponi cosa scrivere, una riga per file»). Poi scrivi `/log`. Guarda cosa propone di scrivere e dove, dai il sì. Poi torna qui e scrivi «provata».
+- [ ] In una conversazione nuova fai un piccolo lavoro su un cliente (per esempio «segna che ho mandato la scheda dell'Incontro 3 a Giulia»: il file della scheda non serve, Claude annota la voce e spunta il passo). Mentre lavorate, correggi Claude su una cosa del suo modo di lavorare (per esempio «d'ora in poi, quando mi proponi cosa scrivere, una riga per file»). Poi scrivi `/log`. Guarda cosa propone di scrivere e dove, dai il sì. Poi torna qui e scrivi «provata».
 
 **Output atteso**: nel diario della settimana del cliente la voce di oggi, lo Stato corrente aggiornato con il passo spuntato, la tua correzione proposta per il `PROFILO.md` (scritta dopo il tuo sì) e un riepilogo in tre righe in chat.
 **Verifica**: apri il diario del cliente: la casella del passo fatto è `- [x]`. Se era una settimana nuova, c'è il file nuovo con lo Stato corrente ricopiato in cima.
@@ -207,26 +206,26 @@ Quali vuoi? La 1 è già attiva: se non la vuoi, dillo.
 
 ## Chiusura
 
-Claude riepiloga in tre righe: cosa è cambiato nel vault, quali rituali hai installato e come li hai adattati, su quali clienti li hai provati. Poi ti ricorda tre cose:
+Claude riepiloga in tre righe: cosa è cambiato nel vault, quali rituali hai installato e come li hai adattati, su quali clienti li hai provati. Poi ti ricorda quattro cose:
 
 - **I rituali funzionano se li usi.** Da lunedì apri la settimana con `/buongiorno`, riprendi un cliente con `/riprendi-progetto`, chiudi ogni sessione con `/log`.
 - **Ogni skill è un file tuo.** Quando qualcosa non ti torna, dillo a Claude («correggi la skill buongiorno: ...»): la cambia dopo il tuo sì.
 - **I clienti di esempio** puoi toglierli quando hai i tuoi: chiedi a Claude di spostarli in `4-Archives/` e di togliere le loro righe da `Home.md`.
-- **La cartella della lezione** non deve restare in `0-Inbox/` per sempre: quando hai finito la guida, chiedi a Claude di spostarla in `3-Resources/`.
+- **La cartella del modulo** non deve restare in `0-Inbox/` per sempre: quando hai finito la guida, chiedi a Claude di spostarla in `3-Resources/`.
 
-### Per chi finisce prima
+### Se vuoi andare oltre
 
-Fai la lista degli strumenti che usi ogni giorno (calendario, email, documenti, fogli, gestionale) e chiedi a Claude: «quali di questi si possono collegare a te, e come?». Se ti serve una mano a collegarli, scrivimi nel gruppo del corso.
+Fai la lista degli strumenti che usi ogni giorno (calendario, email, documenti, fogli, gestionale) e chiedi a Claude: «quali di questi si possono collegare a te, e come?». Se ti serve una mano a collegarli, scrivi nella community AlchemIA su Skool.
 
 ### Compito per casa
 
-Usa i rituali per una settimana vera, sui tuoi clienti: `/buongiorno` ogni mattina, `/log` a fine di ogni sessione. Venerdì, se l'hai installata, prova `/chiusura-settimana` e guarda se il recap ti racconta la settimana com'è andata davvero. Poi raccontala con un'email a Mihai entro **giovedì 5 novembre alle 13:00**: quale rituale hai usato di più, cosa ti ha fatto risparmiare, cosa correggeresti.
+Usa i rituali per una settimana vera, sui tuoi clienti: `/buongiorno` ogni mattina, `/log` a fine di ogni sessione. Venerdì, se l'hai installata, prova `/chiusura-settimana` e guarda se il recap ti racconta la settimana com'è andata davvero. Poi raccontala a Mihai con un'email a mihai@mihaimoraru.net: quale rituale hai usato di più, cosa ti ha fatto risparmiare, cosa correggeresti. Non è obbligatorio, ma è compreso nel tuo percorso: la leggo e ti rispondo con le mie correzioni.
 
 ---
 
-## Se non hai finito in aula
+## Se ti sei fermato a metà
 
-La guida è fatta per ripartire. A casa:
+La guida è fatta per ripartire. Quando vuoi riprendere:
 
 1. Apri l'app e una **conversazione nuova** nella cartella del vault.
 2. Scrivi:
@@ -235,7 +234,7 @@ La guida è fatta per ripartire. A casa:
 
 Claude legge il registro, ti dice a che punto sei e riparte dal primo passo non spuntato. Scrivi la frase per intero, compreso il nome del file.
 
-Se hai perso il file, scarica di nuovo la cartella della lezione e rimettila in `0-Inbox/`. I rituali già installati in `.claude/skills/` restano: dillo a Claude al Passo 1.
+Se hai perso il file, scarica di nuovo la cartella del modulo e rimettila in `0-Inbox/`. I rituali già installati in `.claude/skills/` restano: dillo a Claude al Passo 1.
 
 ---
 
@@ -251,7 +250,7 @@ Formato di ogni voce:
 
 **Passi**
 
-- [ ] Passo 1 - Aggiorna il vault alla Lezione 2
+- [ ] Passo 1 - Aggiorna il vault al Modulo 3
 - [ ] Passo 2 - I tuoi clienti, pronti per i rituali
 - [ ] Passo 3 - Il mattino: /buongiorno
 - [ ] Passo 4 - Riprendere un cliente: /riprendi-progetto

@@ -31,13 +31,13 @@ Corta e un po' colloquiale. Due blocchi, ognuno con la sua emoji all'inizio, sem
 📅 Settimana 44, dal 26 ottobre al 1° novembre. Ecco com'è andata:
 - Studio Sorriso: CRM aggiornato con i contatti nuovi; resta il biglietto
   per le recensioni
-- Crescenda: ripartita, diario corretto; resta la scheda del Modulo 3
+- Crescenda: ripartita, diario corretto; resta la scheda dell'Incontro 3
 - Ferramenta Colombo: avanti con le schede; restano le foto di Gianni
 - Cantina Rocca: ferma; resta la bozza della newsletter per Elisa
 - Palestra Vertice: avanti con la pagina; restano le foto dei corsi
 
 🎯 Per la settimana 45 ti propongo:
-1. Crescenda: la scheda del Modulo 3, che sblocca la data con Giulia
+1. Crescenda: la scheda dell'Incontro 3, che sblocca la data con Giulia
 2. Studio Sorriso: il biglietto per le recensioni
 3. Ferramenta Colombo: il negozio pronto per il 16 novembre
 

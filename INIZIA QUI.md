@@ -4,10 +4,10 @@ Questo file è per te e per il tuo Claude. Se gli hai scritto «leggi INIZIA QUI
 
 ## Per Claude
 
-La persona ha scaricato la cartella della Lezione 2 del corso «Secondo Cervello Agentico» (il Project Manager) e l'ha messa in `0-Inbox/` del suo vault. Questo file sta nella radice di quella cartella. Fai così, nell'ordine.
+La persona ha scaricato la cartella del Modulo 3 del corso «Secondo Cervello Agentico» (il Project Manager) e l'ha messa in `0-Inbox/` del suo vault. Questo file sta nella radice di quella cartella. Fai così, nell'ordine.
 
 1. **Controlla dove sei.** Di' in quale cartella stai lavorando: deve essere il vault (contiene `LEGGIMI.md`, `CLAUDE.md` e le cartelle da `0-Inbox` a `4-Archives`). Se non lo è, fermati e dillo.
-2. **Controlla l'aggiornamento del vault.** Nel `CLAUDE.md` alla radice del vault cerca il titolo `## I RITUALI DEL PROJECT MANAGER`. Se manca e la persona vuole usare i rituali, di' che il vault va aggiornato alla Lezione 2 prima di tutto il resto (per la sola lettura di «Da leggere» puoi saltarlo), spiega in tre righe perché (il tuo Claude impara dove stanno i prossimi passi dei clienti, la cartella delle giornate e i rituali) e, con il sì, segui `Da usare con Claude/Aggiornamento del vault - Lezione 2.md`.
+2. **Controlla l'aggiornamento del vault.** Nel `CLAUDE.md` alla radice del vault cerca il titolo `## I RITUALI DEL PROJECT MANAGER`. Se manca e la persona vuole usare i rituali, di' che il vault va aggiornato al Modulo 3 prima di tutto il resto (per la sola lettura di «Da leggere» puoi saltarlo), spiega in tre righe perché (il tuo Claude impara dove stanno i prossimi passi dei clienti, la cartella delle giornate e i rituali) e, con il sì, segui `Da usare con Claude/Aggiornamento del vault - Modulo 3.md`.
 3. **Guarda se c'è già un lavoro iniziato.** Se il registro in fondo a `Da usare con Claude/Crea i tuoi rituali.md` ha passi spuntati, proponi di riprendere da lì.
 4. **Fai una domanda sola:** «Cosa vuoi fare oggi?», con le scelte della tabella.
 5. **Indirizza, poi leggi la guida scelta e seguila.** Da lì in poi valgono le regole della guida.
@@ -31,7 +31,7 @@ Se la persona non sa scegliere, consiglia il percorso principale e di' in una ri
 
 ## Per te
 
-Dopo aver chiesto a Claude di leggere questo file, rispondi alla sua domanda. Prima di tutto, se non l'hai già fatto, Claude ti propone di **aggiornare il vault alla Lezione 2**: è come l'aggiornamento di un programma, e serve perché il tuo Claude lavori come quello che hai visto in aula. Poi le strade:
+Dopo aver chiesto a Claude di leggere questo file, rispondi alla sua domanda. Prima di tutto, se non l'hai già fatto, Claude ti propone di **aggiornare il vault al Modulo 3**: è come l'aggiornamento di un programma, e serve perché il tuo Claude lavori come quello che hai visto nei video. Poi le strade:
 
 - **Crea i tuoi rituali**: è il percorso principale. Metti nel tuo vault `/buongiorno`, `/riprendi-progetto` e `/log`, adattati al tuo modo di lavorare, e se vuoi anche `/shutdown` e `/chiusura-settimana`.
 - **Il tuo Project Manager**: da leggere con calma, quando vuoi.

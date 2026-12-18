@@ -29,17 +29,17 @@ Un po' più lunga di quella di `/buongiorno`, perché ricostruisce un quadro, ma
 📍 Crescenda Academy è ferma da due settimane: l'ultima volta ci avete
 lavorato venerdì 16 ottobre.
 
-Eravate a due moduli fatti su cinque. Il prossimo è il Modulo 3, sulla
+Eravate a due incontri fatti su cinque. Il prossimo è l'Incontro 3, sulla
 distribuzione: prima la scheda per Giulia, poi le slide, poi la data.
 
 📌 Cosa avete deciso:
-- i moduli sono passati da 6 a 5: quello sull'email lo segue il fornitore
+- gli incontri sono passati da 6 a 5: quello sull'email lo segue il fornitore
   della piattaforma (call del 13 ottobre);
-- ogni modulo ha slide e scheda, e la scheda va a Giulia prima delle slide.
+- ogni incontro ha slide e scheda, e la scheda va a Giulia prima delle slide.
 
 ⚠️ Nel diario due cose non tornano:
-- dice «2 di 6 moduli», ma dal 13 ottobre i moduli sono 5;
-- chiede ancora la bozza del modulo sull'email, che è stato tolto.
+- dice «2 di 6 incontri», ma dal 13 ottobre gli incontri sono 5;
+- chiede ancora la bozza dell'incontro sull'email, che è stato tolto.
 
 Ti torna questo quadro?
 ```
@@ -48,7 +48,7 @@ Dopo il sì, il secondo messaggio è ancora più corto:
 
 ```text
 🎯 Da dove ripartirei:
-1. la scheda del Modulo 3 per Giulia: senza quella non fissa la data;
+1. la scheda dell'Incontro 3 per Giulia: senza quella non fissa la data;
 2. poi le slide, con gli esempi dei corsi di Crescenda.
 
 Se mi dai il sì, apro la settimana nuova con il diario corretto.

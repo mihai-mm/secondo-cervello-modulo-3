@@ -1,12 +1,12 @@
 # Il tuo Project Manager
 
-Lezione 2. Nella Lezione 1 hai costruito i primi collaboratori della squadra: il **Commerciale** (dalla call alla proposta) e l'**Account Manager** (una memoria per ogni cliente).
+Modulo 3. Nel Modulo 2 hai costruito i primi collaboratori della squadra: il **Commerciale** (dalla call alla proposta) e l'**Account Manager** (una memoria per ogni cliente).
 
 Oggi sali di un livello. Non più un cliente alla volta, ma **tutti insieme**. Arriva il collaboratore che tiene il filo di tutto: il tuo **Assistente personale e Project Manager**.
 
-Il filo della lezione è una storia. **Alberto** è il titolare di Bussola, l'agenzia dove lavorano anche Luca e Paola. È una piccola azienda e lui non segue un cliente solo: li tiene insieme tutti. Lunedì mattina apre il portatile e ha cinque clienti in testa, ognuno con la sua storia, le sue decisioni prese settimane fa e già sfumate. Lo seguiamo per una giornata tipo: apre la giornata, recupera un cliente, lavora, salva, chiude la sera, chiude la settimana. Ogni gesto è un rituale che poi rifai sui tuoi clienti veri.
+Il filo del modulo è una storia. **Alberto** è il titolare di Bussola, l'agenzia dove lavorano anche Luca e Paola. È una piccola azienda e lui non segue un cliente solo: li tiene insieme tutti. Lunedì mattina apre il portatile e ha cinque clienti in testa, ognuno con la sua storia, le sue decisioni prese settimane fa e già sfumate. Lo seguiamo per una giornata tipo: apre la giornata, recupera un cliente, lavora, salva, chiude la sera, chiude la settimana. Ogni gesto è un rituale che poi rifai sui tuoi clienti veri.
 
-Due idee reggono tutta la lezione:
+Due idee reggono tutto il modulo:
 
 - **Un secondo cervello che ricorda al posto tuo.** Ogni cliente ha la sua cartella, e Claude la rilegge ogni volta che lo riapri. Tu non tieni più tutto a mente.
 - **Dei rituali.** Comandi che aprono e chiudono la giornata e la settimana, così il filo non si spezza mai tra un giorno e l'altro, tra un cliente e l'altro.
@@ -19,7 +19,7 @@ Ogni cliente è un progetto, una storia, una decisione presa due settimane fa ch
 
 Non è il lavoro a stancarlo. È il continuo **«ripartire da capo»**. E più clienti aggiungi, più quella mezz'ora cresce. C'è anche un rischio in più: un team di collaboratori AI lavora in fretta, e se nessuno tiene il filo i pezzi si perdono ancora più velocemente.
 
-Il resto della lezione è la cura: un rituale per ogni momento della giornata, e una memoria che tiene il filo al posto tuo.
+Il resto del modulo è la cura: un rituale per ogni momento della giornata, e una memoria che tiene il filo al posto tuo.
 
 ## Aprire la giornata: `/buongiorno`
 
@@ -34,7 +34,7 @@ Il primo rituale. Quello che trasforma il lunedì caotico in una lista chiara.
 3. la **chiusura di ieri sera**, se l'hai fatta;
 4. le **priorità della settimana**, le due o tre cose che contano di più.
 
-Li mette insieme e ti restituisce il piano: ecco le cose di oggi, in ordine, cliente per cliente. Poi fa la cosa che cambia tutto: **ti propone su cosa concentrarti**, con il motivo («la scheda del Modulo 3: Crescenda è ferma da due settimane»), e tu confermi o cambi. Non ti scarica solo una lista e non ti chiede di scegliere da zero: ti porta una proposta, così la giornata ha un fuoco.
+Li mette insieme e ti restituisce il piano: ecco le cose di oggi, in ordine, cliente per cliente. Poi fa la cosa che cambia tutto: **ti propone su cosa concentrarti**, con il motivo («la scheda dell'Incontro 3: Crescenda è ferma da due settimane»), e tu confermi o cambi. Non ti scarica solo una lista e non ti chiede di scegliere da zero: ti porta una proposta, così la giornata ha un fuoco.
 
 Quel piano non resta un pensiero che svanisce: viene **scritto** nella nota di oggi, in `Daily/`.
 
@@ -42,7 +42,7 @@ Quel piano non resta un pensiero che svanisce: viene **scritto** nella nota di o
 
 Qui incontri i due modi in cui il tuo secondo cervello è organizzato:
 
-- l'**asse cliente**: la cartella di ogni cliente in `1-Projects/`, con la sua memoria. È quella che hai costruito nella Lezione 1.
+- l'**asse cliente**: la cartella di ogni cliente in `1-Projects/`, con la sua memoria. È quella che hai costruito nel Modulo 2.
 - l'**asse giornata**: la **nota del giorno** in `Daily/`, dove finisce il piano di oggi. Taglia tutti i clienti: è la tua giornata, non quella di un cliente solo.
 
 `/buongiorno` lavora sull'asse giornata leggendo l'asse cliente.
@@ -54,7 +54,7 @@ Qui incontri i due modi in cui il tuo secondo cervello è organizzato:
 
 ## Recuperare un cliente: `/riprendi-progetto`
 
-Il cuore della lezione. Il «recupera il contesto» che Alberto cercava da sempre.
+Il cuore del modulo. Il «recupera il contesto» che Alberto cercava da sempre.
 
 **Il problema.** Prima cosa in lista: un cliente che non tocchi da due settimane, e in mezzo altri quattro. Dove eravamo rimasti? A che punto è il progetto? Cosa avevamo deciso? Una volta avresti riaperto tutto a mano per ricostruire.
 
@@ -71,9 +71,9 @@ Una cosa importante: Claude non parte a testa bassa. Prima ti **mostra lo stato 
 
 Fermati un attimo. Come faceva Claude a sapere tutto questo del cliente? **Nessuna magia, ma un metodo di lavoro.** Ha riletto i file della cartella: gli stessi che tu e il tuo team gli avete fatto salvare nelle sessioni precedenti. È tutto lì, scritto, e Claude lo rilegge ogni volta che riapri il cliente.
 
-Vale la pena aprire il cofano, perché è il motore di tutta la lezione.
+Vale la pena aprire il cofano, perché è il motore di tutto il modulo.
 
-**1. Il vault ha le sue regole.** Il `CLAUDE.md` del vault, con `PROFILO.md` e `SOUL.md` in `_claude/`, dice a Claude come lavori, sempre, su qualunque cliente. Li hai preparati nella Lezione 0. Se le regole sono scritte bene, Claude lavora solo su ciò che serve: risparmi tempo e ottieni risultati migliori.
+**1. Il vault ha le sue regole.** Il `CLAUDE.md` del vault, con `PROFILO.md` e `SOUL.md` in `_claude/`, dice a Claude come lavori, sempre, su qualunque cliente. Li hai preparati nel Modulo 1. Se le regole sono scritte bene, Claude lavora solo su ciò che serve: risparmi tempo e ottieni risultati migliori.
 
 **2. La cartella del cliente è la sua memoria.** Dentro ci sono pochi file, ognuno con un ruolo:
 
@@ -87,7 +87,7 @@ Vale la pena aprire il cofano, perché è il motore di tutta la lezione.
 
 È questo che fa la differenza tra «ricomincio da capo» e «so sempre dove siamo».
 
-> Una nota per il futuro: qui Claude conosce ogni **cliente** perché ne rilegge la cartella. Il `SOUL.md` della Lezione 0 è l'inizio di una memoria più profonda, quella che conosce **te** attraverso tutti i progetti. La facciamo crescere nella Lezione 5.
+> Una nota per il futuro: qui Claude conosce ogni **cliente** perché ne rilegge la cartella. Il `SOUL.md` del Modulo 1 è l'inizio di una memoria più profonda, quella che conosce **te** attraverso tutti i progetti. La facciamo crescere nel Modulo 6.
 
 ## I prossimi passi stanno nel diario
 
@@ -96,13 +96,13 @@ Per tenere le cose da fare in ordine non ti serve un gestionale: bastano i **pro
 ```
 ## Stato corrente
 
-- **Fase:** Erogazione dei moduli (2 di 5 fatti)
-- **Dove siamo:** Modulo 2 erogato, ora si prepara il Modulo 3 sulla distribuzione.
+- **Fase:** Erogazione degli incontri (2 di 5 fatti)
+- **Dove siamo:** Incontro 2 erogato, ora si prepara l'Incontro 3 sulla distribuzione.
 - **Cosa blocca:** manca la data dell'incontro con Giulia.
 - **Prossimi passi:**
-  - [x] Raccogliere il feedback dei primi due moduli
-  - [ ] Scrivere la scheda operativa del Modulo 3 e mandarla a Giulia
-  - [ ] Fissare con Giulia la data del Modulo 3
+  - [x] Raccogliere il feedback dei primi due incontri
+  - [ ] Scrivere la scheda operativa dell'Incontro 3 e mandarla a Giulia
+  - [ ] Fissare con Giulia la data dell'Incontro 3
 ```
 
 Spunti un passo quando lo chiudi, ne aggiungi uno quando nasce. Quando una fase si chiude, scrivi la fase nuova. Il progetto avanza, e lo vedi a colpo d'occhio. E siccome i prossimi passi vivono accanto al resto della memoria del cliente, `/buongiorno` li trova la mattina e `/riprendi-progetto` li ritrova dopo settimane.
@@ -115,7 +115,7 @@ Finora il lavoro è vissuto dentro il vault. Ma il lavoro vero è anche fuori: i
 
 **Il problema.** Se Claude non li raggiunge, torni tu a fare il ponte a mano.
 
-**L'idea che sblocca tutto: Claude usa gli strumenti che già usi.** Non li sostituisce, ci si collega. Oggi vediamo i modi più semplici; quelli più avanzati li vediamo nella Lezione 3, con Paola.
+**L'idea che sblocca tutto: Claude usa gli strumenti che già usi.** Non li sostituisce, ci si collega. Oggi vediamo i modi più semplici; quelli più avanzati li vediamo nel Modulo 4, con Paola.
 
 Cosa colleghi tipicamente:
 
@@ -184,7 +184,7 @@ Fai un passo indietro e guarda cosa hai messo in piedi. Una giornata intera, ten
 
 Il filo non lo tieni più tu a memoria: lo tiene il **sistema**. Tu fai la parte che conta: le scelte, i clienti, la squadra. E ritrovi la serenità di sapere che nessun pezzo è rimasto in giro.
 
-**Ora tocca a te.** Nell'esercitazione aggiorni il tuo vault e metti questi rituali sul tuo secondo cervello, con Claude che te li spiega e li adatta a come lavori. La prossima volta, nella Lezione 3, arriva Paola, l'Analista: far parlare gli strumenti tra loro e trasformare i dati in report e slide.
+**Ora tocca a te.** Nell'esercitazione aggiorni il tuo vault e metti questi rituali sul tuo secondo cervello, con Claude che te li spiega e li adatta a come lavori. Nel prossimo modulo, il Modulo 4, arriva Paola, l'Analista: far parlare gli strumenti tra loro e trasformare i dati in report e slide.
 
 ## Cosa ti porti a casa oggi
 

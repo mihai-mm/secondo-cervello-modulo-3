@@ -2,7 +2,7 @@
 
 Qui trovi i cinque rituali del Project Manager già fatti. Funzionano così come sono, ma **la strada consigliata è installarli con la guida «Crea i tuoi rituali»**: Claude te li spiega, ti fa una o due domande e li adatta al tuo modo di lavorare prima di installarli. Un rituale che hai adattato tu ti somiglia di più.
 
-Prima di installarli, il vault va aggiornato alla Lezione 2 (`Da usare con Claude/Aggiornamento del vault - Lezione 2.md`): le skill cercano i prossimi passi nel diario dei clienti e la nota del giorno in `Daily/`, come dice il `CLAUDE.md` aggiornato.
+Prima di installarli, il vault va aggiornato al Modulo 3 (`Da usare con Claude/Aggiornamento del vault - Modulo 3.md`): le skill cercano i prossimi passi nel diario dei clienti e la nota del giorno in `Daily/`, come dice il `CLAUDE.md` aggiornato.
 
 ## Cosa c'è
 

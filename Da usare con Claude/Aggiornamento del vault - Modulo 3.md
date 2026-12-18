@@ -1,6 +1,6 @@
-# Aggiornamento del vault - Lezione 2
+# Aggiornamento del vault - Modulo 3
 
-Questo file aggiorna il tuo vault per la Lezione 2, come l'aggiornamento di un programma: insegna al tuo Claude come lavora un Project Manager. Non lo leggi tu: lo applica Claude, quando segui `INIZIA QUI.md` o la guida «Crea i tuoi rituali».
+Questo file aggiorna il tuo vault per il Modulo 3, come l'aggiornamento di un programma: insegna al tuo Claude come lavora un Project Manager. Non lo leggi tu: lo applica Claude, quando segui `INIZIA QUI.md` o la guida «Crea i tuoi rituali».
 
 Cosa cambia, in breve:
 
@@ -37,11 +37,11 @@ Aggiungi questa sezione subito dopo la fine di «SALVARE IL LAVORO» (prima di �
 ```
 ## I RITUALI DEL PROJECT MANAGER
 
-Dalla Lezione 2 del corso: il modo di tenere insieme più clienti senza ripartire da capo ogni mattina.
+Dal Modulo 3 del corso: il modo di tenere insieme più clienti senza ripartire da capo ogni mattina.
 
 **I task stanno nel diario.** In ogni progetto, lo `## Stato corrente` in cima al diario della settimana dice:
 
-- **Fase:** a che punto è il progetto (per esempio «Erogazione dei moduli, 2 di 5 fatti»);
+- **Fase:** a che punto è il progetto (per esempio «Erogazione degli incontri, 2 di 5 fatti»);
 - **Dove siamo** e **cosa blocca**, in una o due righe ciascuno;
 - **Prossimi passi:** le cose da fare, una per riga, come caselle: `- [ ]` da fare, `- [x]` fatto. Si spuntano quando si chiudono, si aggiungono quando nascono.
 
@@ -51,7 +51,7 @@ Dalla Lezione 2 del corso: il modo di tenere insieme più clienti senza ripartir
 
 **La giornata.** In `Daily/AAAA-MM-GG.md` c'è la nota del giorno: il focus della mattina, il piano cliente per cliente e, se la persona chiude la giornata, la chiusura della sera. I recap della settimana stanno in `Daily/AAAA-Www - recap della settimana.md`, con le priorità della settimana dopo.
 
-**I rituali**, ognuno con la sua procedura in `.claude/skills/` (si installano con la guida della Lezione 2):
+**I rituali**, ognuno con la sua procedura in `.claude/skills/` (si installano con la guida del Modulo 3):
 
 | Quando | Rituale | Cosa fa |
 |---|---|---|
